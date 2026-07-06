@@ -32,3 +32,5 @@ elif ch == 4:
         print("Division by 0 is not allowed") 
 else:
     print("Invalid choice! please enter from (1 to 4)")
+    print("Thank you for using Simple Calculator")
+    
